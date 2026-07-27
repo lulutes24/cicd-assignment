@@ -1,0 +1,13 @@
+package com.example.student_course.service;
+
+import com.example.student_course.model.Student;
+import org.springframework.data.domain.Page;
+import java.util.List;
+
+public interface StudentService {
+    List<Student> getAllStudents();
+    void saveStudent(Student student);
+    Student getStudentById(long sid);
+    void deleteStudentById(long sid);
+    Page<Student> findPaginated(int pageNo, int pageSize, String sortField, String sortDirection);
+}
